@@ -25,4 +25,4 @@ workspace.DescendantAdded:Connect(function(obj)
     aplicarTransparencia(obj)
 end)
 
--- by masssync >3
+-- by masssync/ferrari >3
